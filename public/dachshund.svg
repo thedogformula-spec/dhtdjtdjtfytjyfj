@@ -1,0 +1,6 @@
+<svg viewBox="0 0 160 40" xmlns="http://www.w3.org/2000/svg">
+  <!-- Elongated Dachshund silhouette -->
+  <path d="M8 18 Q4 18 2 15 Q0 12 2 9 L5 7 Q8 5 12 6 L18 8 Q22 9 28 9 L125 9 Q135 9 142 10 L148 12 Q152 14 154 18 Q156 22 153 26 Q150 28 146 27 L142 25 Q140 23 137 24 L134 26 Q133 29 135 32 Q136 35 133 37 L129 38 Q125 38 123 35 Q122 32 123 29 L124 26 Q124 24 121 23 L38 23 Q35 24 35 27 L36 30 Q36 33 34 36 Q31 38 27 37 L24 35 Q22 32 24 29 Q26 26 24 24 L20 23 Q16 23 12 22 L8 18 Z" fill="currentColor"/>
+  <!-- Head detail - ear -->
+  <ellipse cx="6" cy="11" rx="5" ry="6" fill="currentColor"/>
+</svg>

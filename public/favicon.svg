@@ -1,0 +1,6 @@
+<svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <rect width="32" height="32" rx="6" fill="#7FFFD4"/>
+  <!-- Compact dachshund for favicon -->
+  <path d="M4 16 Q2 16 2 14 Q2 12 4 11 L6 10 Q8 10 12 10 L22 10 Q26 10 28 11 Q30 13 29 16 Q28 18 26 17 L25 16 Q24 17 25 19 Q25 21 23 21 Q21 21 21 19 L21 17 L10 17 L10 19 Q10 21 8 21 Q6 21 6 19 Q7 17 6 16 L4 16 Z" fill="#3D3D3D"/>
+  <ellipse cx="4" cy="13" rx="2" ry="2.5" fill="#3D3D3D"/>
+</svg>

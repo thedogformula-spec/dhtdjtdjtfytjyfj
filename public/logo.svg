@@ -1,0 +1,9 @@
+<svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="30" font-family="'DM Sans', sans-serif" font-weight="700" font-size="22" fill="#3D3D3D">THE</text>
+  <text x="20" y="55" font-family="'DM Sans', sans-serif" font-weight="700" font-size="22" fill="#3D3D3D">DOG</text>
+  <text x="20" y="80" font-family="'DM Sans', sans-serif" font-weight="700" font-size="22" fill="#3D3D3D">FORMULA</text>
+  <!-- Dachshund silhouette -->
+  <path d="M20 100 Q15 100 12 97 Q10 95 10 92 L12 90 Q14 88 18 88 L25 89 Q30 89 35 89 L120 89 Q140 89 150 89 L155 90 Q158 91 160 94 Q162 97 160 100 Q158 103 155 103 L150 102 Q148 100 145 100 L140 101 Q138 103 140 105 Q142 108 140 110 L138 112 Q135 113 132 112 Q130 110 130 107 L130 104 Q130 102 128 101 L40 101 Q38 102 38 104 L38 107 Q38 110 36 112 Q33 113 30 112 L28 110 Q26 108 28 105 Q30 103 28 101 L25 100 Z" fill="#3D3D3D"/>
+  <!-- Dog ear -->
+  <ellipse cx="17" cy="93" rx="4" ry="5" fill="#3D3D3D"/>
+</svg>
